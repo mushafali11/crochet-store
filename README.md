@@ -1,10 +1,10 @@
-# Crochet Store
+## Crocus Crochet
 
 A full-stack e-commerce website for a small handmade crochet business.
 Customers browse products and place Cash on Delivery (COD) orders as guests;
 store owners manage products, orders and stock through a protected admin portal.
 
-> The store name, logo and contact details are placeholders for now.
+> Store name: crocuscrochet. Logo and contact details are placeholders for now.
 
 ## Tech Stack
 
