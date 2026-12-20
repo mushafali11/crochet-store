@@ -1,0 +1,39 @@
+# ---------- Dependencies ----------
+node_modules/
+
+# ---------- Environment variables and secrets ----------
+# Real secrets live in .env files and must NEVER be committed.
+.env
+.env.*
+# ...but the example files (variable names only, no real values) ARE committed.
+!.env.example
+
+# ---------- Build output ----------
+dist/
+build/
+coverage/
+.vite/
+
+# ---------- Logs ----------
+*.log
+npm-debug.log*
+logs/
+
+# ---------- Local uploads / temp files ----------
+tmp/
+temp/
+server/uploads/
+
+# ---------- Hosting tool folders ----------
+.netlify/
+.render/
+
+# ---------- Editor and OS files ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Local-only files ----------
+*.local
