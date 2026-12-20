@@ -1,0 +1,18 @@
+{
+  "name": "crocuscrochet-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "REST API for the Crocus Crochet online store",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
